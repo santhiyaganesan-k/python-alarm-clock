@@ -1,0 +1,48 @@
+[
+    {
+        "time": "09:10",
+        "label": "Office",
+        "days": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri"
+        ]
+    },
+    {
+        "time": "05:02",
+        "label": "Check",
+        "days": [
+            "Tue"
+        ]
+    },
+    {
+        "time": "17:03",
+        "label": "Tue",
+        "days": [
+            "Tue"
+        ]
+    },
+    {
+        "time": "17:09",
+        "label": "check",
+        "days": [
+            "Tue"
+        ]
+    },
+    {
+        "time": "17:14",
+        "label": "Check",
+        "days": [
+            "Tue"
+        ]
+    },
+    {
+        "time": "17:15",
+        "label": "Lock check",
+        "days": [
+            "Tue"
+        ]
+    }
+]
